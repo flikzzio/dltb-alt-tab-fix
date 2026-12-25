@@ -1,6 +1,6 @@
 # Dying Light: The Beast – Alt+Tab mouse fix
 
-Alt+Tab out of the game and sometimes the mouse stays stuck until you click the left and right buttons. This does that for you, automatically, the moment you leave the game.
+Alt+Tab out of the game and sometimes the mouse stays stuck until you click the left and right buttons. This stops that by minimizing the game the moment you leave it, so it lets go of the mouse.
 
 **Windows 10 / 11 · Steam · nothing to download besides this repo**
 
@@ -33,11 +33,11 @@ When the game loses focus, it:
 
 1. Releases the cursor lock.
 2. Waits until the Alt+Tab switcher is closed and Alt and the mouse buttons are released.
-3. Sends one right click and one left click into its own tiny invisible window, then puts the cursor back.
+3. Minimizes the game, without taking focus from the window you picked.
 
-The clicks never reach your desktop, browser or anything else. If another window is covering the spot, it does not click.
+Alt+Tab or click the taskbar icon to go back. Because the game is minimized, it will not stay visible on a second monitor while you use another window.
 
-It **does not** read or change game memory, game files or saves, and it does nothing while you are playing.
+It sends **no mouse or keyboard input**, so it can't fire your grappling hook or any other action. It does not read or change game memory, game files or saves.
 
 ## Uninstall
 
@@ -51,14 +51,13 @@ Double-click `Uninstall.bat`, or paste:
 
 | Problem | Try |
 | --- | --- |
-| Mouse still stuck | Open `%LOCALAPPDATA%\DLTBAltTabFix\fix.log`. Each Alt+Tab should add a line. Please [open an issue](https://github.com/flikzzio/dltb-alt-tab-fix/issues) with it. |
-| Log says the click was not delivered | Don't run the game or Steam as administrator. |
+| Mouse still stuck | Open `%LOCALAPPDATA%\DLTBAltTabFix\fix.log`. Each Alt+Tab should add two lines. Please [open an issue](https://github.com/flikzzio/dltb-alt-tab-fix/issues) with it. |
 | Installer can't find Steam | It prints the line to paste into **Properties → Launch Options**. |
 | Not using Steam | Run `DLTBAltTabFix.exe --watch` after starting the game. |
 
-## How it was tested
+## Updating
 
-The focus handling, click and launch option editing were tested on Windows 11 with a stand-in game window. Reports on whether it clears the bug on your PC are welcome.
+Close the game and run the install command again.
 
 ## Notes
 

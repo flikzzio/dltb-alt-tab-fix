@@ -52,6 +52,7 @@ Double-click `Uninstall.bat`, or paste:
 | Problem | Try |
 | --- | --- |
 | Mouse still stuck | Open `%LOCALAPPDATA%\DLTBAltTabFix\fix.log`. Each Alt+Tab should add two lines. Please [open an issue](https://github.com/flikzzio/dltb-alt-tab-fix/issues) with it. |
+| Grappling hook fires when you Alt+Tab | The hook is bound to **Alt** by default, so the game sees it before you tab away. Rebind it in the game's **Controls** menu. |
 | Installer can't find Steam | It prints the line to paste into **Properties → Launch Options**. |
 | Not using Steam | Run `DLTBAltTabFix.exe --watch` after starting the game. |
 
